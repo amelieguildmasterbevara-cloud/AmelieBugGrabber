@@ -1,0 +1,8 @@
+## Interface: 120107
+## Title: AmelieBugGrabber
+## Notes: Instant early Lua error catcher & AI formatter.
+## Author: Amelie
+## Version: 1.0.0
+## SavedVariables: AmelieBugGrabberDB
+
+Core.lua
