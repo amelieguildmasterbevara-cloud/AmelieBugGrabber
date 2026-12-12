@@ -540,8 +540,15 @@ local modeLabel = copyFrame:CreateFontString(nil, "OVERLAY", "GameFontNormalSmal
 modeLabel:SetPoint("RIGHT", testBtn, "LEFT", -10, 0)
 copyFrame.modeLabel = modeLabel
 end
-copyFrame:Show()
-RefreshWindowText()
+if AmelieOptionsFrame and AmelieOptionsFrame:IsShown() then
+        AmelieOptionsFrame:Hide()
+    end
+    if AmelieFramesPanel and AmelieFramesPanel:IsShown() then
+        AmelieFramesPanel:Hide()
+    end
+
+    RefreshWindowText()
+    copyFrame:Show()
 end
 -- In-Game Addon Security / Antivirus Scanner
 local function RunAmelieSecurityScan(silentIfClean)
